@@ -1,0 +1,28 @@
+<h1> App Component. {{helloworld}}</h1>
+<p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Non magni quis ipsam in ea vel nostrum aperiam nihil repellat corporis! Quo fugit molestias delectus magnam esse nesciunt laudantium quam. Sed!</p>
+<input
+  type="text"
+  [(ngModel)]="helloworld"
+  (keyup)="HelloWorldDegistirici($event)"
+  placeholder="Yazı Değiştirici">
+<p> Test Aracı</p>
+<div>
+<select [(ngModel)]="helloworld">
+    <option value="a">1</option>
+    <option value="b">2</option>
+    <option  value="c">3</option>
+    <option value="d">4</option>
+</select>
+
+</div>
+<div> 
+<textarea [(ngModel)]="helloworld"></textarea>
+
+ </div>
+<input type="text" [(ngModel)]="helloworld">  
+
+<app-home></app-home>
+<app-contact>
+</app-contact>
+<app-about></app-about>
+<app-not-defteri></app-not-defteri>
